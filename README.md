@@ -77,13 +77,22 @@ puts e.at_most?(42) { |c| 'b' == c }
 
 ## Compatibility
 
-This gem is tested with these Ruby versions (MRI, unless JRuby):
+This gem is tested with these Ruby versions:
 
-- 3.2.9
-- 3.3.9
-- 3.4.7
+* 3.1.7
+* 3.2.11
+* 3.3.14
+* 3.4.13
+* 4.0.10
+* 4.1.0
+* jruby
+* truffleruby
 
-as well as a current version of JRuby and TruffleRuby
+Tests run on GitHub on these OSes:
+
+* ubuntu-latest
+* macos-latest
+* windows-latest
 
 ## Contributing
 
